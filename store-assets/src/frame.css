@@ -16,10 +16,7 @@ body.canvas {
   overflow: hidden;
   font-family: "Segoe UI", Roboto, Arial, sans-serif;
   color: #ffffff;
-  background:
-    radial-gradient(1100px 560px at 88% -12%, rgba(255, 0, 51, 0.3), transparent 62%),
-    radial-gradient(900px 520px at -12% 112%, rgba(62, 166, 255, 0.18), transparent 60%),
-    #0b0b10;
+  background: #0f1016;
 }
 
 .headline {
