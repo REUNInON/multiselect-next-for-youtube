@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" dark class="ytms-active">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Marquee Promo Tile 1400x560</title>
+    <link rel="stylesheet" href="../../styles.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 1400px;
+        height: 560px;
+        overflow: hidden;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        color: #ffffff;
+        background:
+          radial-gradient(850px 520px at 85% 10%, rgba(255, 0, 51, 0.34), transparent 62%),
+          radial-gradient(760px 480px at 10% 95%, rgba(62, 166, 255, 0.24), transparent 64%),
+          #0a0b10;
+      }
+      .marquee {
+        width: 1400px;
+        height: 560px;
+        padding: 52px 68px;
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 54px;
+        align-items: center;
+      }
+      .left {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .logo-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .logo-row img {
+        width: 68px;
+        height: 68px;
+        border-radius: 16px;
+        box-shadow: 0 12px 28px rgba(255, 0, 51, 0.34);
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        font-size: 14px;
+        font-weight: 600;
+        color: #d8dce8;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #22c55e;
+      }
+      h1 {
+        margin: 0;
+        font-size: 56px;
+        font-weight: 800;
+        line-height: 1.06;
+        letter-spacing: -1px;
+      }
+      h1 .accent {
+        color: #ff4d6d;
+      }
+      .desc {
+        margin: 0;
+        font-size: 21px;
+        line-height: 1.42;
+        color: #b8bece;
+        max-width: 590px;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 6px;
+      }
+      .tag {
+        padding: 8px 15px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        font-size: 14.5px;
+        font-weight: 600;
+        color: #eef1f8;
+      }
+
+      /* Right showcase card */
+      .preview {
+        background: #14151c;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .p-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2px 4px 8px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .p-title {
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .p-sub {
+        font-size: 12.5px;
+        color: #9ba1b2;
+      }
+      .p-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: #1b1d26;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .p-row.selected {
+        background: rgba(62, 166, 255, 0.15);
+        border: 2px solid #3ea6ff;
+      }
+      .p-cb {
+        width: 24px;
+        height: 24px;
+        border-radius: 7px;
+        border: 2px solid rgba(255, 255, 255, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .p-row.selected .p-cb {
+        background: #3ea6ff;
+        border-color: #3ea6ff;
+      }
+      .p-thumb {
+        width: 84px;
+        height: 48px;
+        border-radius: 8px;
+        position: relative;
+        flex-shrink: 0;
+      }
+      .p-dur {
+        position: absolute;
+        right: 4px;
+        bottom: 4px;
+        font-size: 10.5px;
+        font-weight: 700;
+        padding: 1px 4px;
+        border-radius: 4px;
+        background: rgba(0, 0, 0, 0.78);
+      }
+      .p-info {
+        flex: 1;
+        min-width: 0;
+      }
+      .p-vtitle {
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .p-vmeta {
+        margin-top: 3px;
+        font-size: 12px;
+        color: #9ba1b2;
+      }
+      .p-bar {
+        margin-top: 4px;
+        padding: 10px 12px;
+        border-radius: 14px;
+        background: rgba(24, 24, 24, 0.96);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .p-bar-btns {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="marquee">
+      <div class="left">
+        <div class="logo-row">
+          <img src="../../icons/icon128.png" alt="MultiSelect Next" />
+          <div class="eyebrow">
+            <span class="dot"></span>
+            Open Source · Chrome &amp; Firefox · Zero Tracking
+          </div>
+        </div>
+        <h1>MultiSelect Next <br /><span class="accent">for YouTube</span></h1>
+        <p class="desc">
+          Select dozens of YouTube videos in one click — bulk add, move, reorder, remove, filter with RegEx, and export playlists.
+        </p>
+        <div class="tags">
+          <span class="tag">Shift + Click Range</span>
+          <span class="tag">RegEx &amp; Duration Filters</span>
+          <span class="tag">Duplicate Finder</span>
+          <span class="tag">6 Languages</span>
+        </div>
+      </div>
+
+      <div class="preview">
+        <div class="p-header">
+          <span class="p-title">Watch Later</span>
+          <span class="p-sub">48 videos · Bulk Mode Active</span>
+        </div>
+
+        <div class="p-row selected">
+          <div class="p-cb">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="p-thumb" style="background: linear-gradient(135deg, #ea580c, #dc2626);"><span class="p-dur">18:05</span></div>
+          <div class="p-info">
+            <div class="p-vtitle">Modern Browser Extensions in Manifest V3</div>
+            <div class="p-vmeta">CodeLab Daily · 94K views</div>
+          </div>
+        </div>
+
+        <div class="p-row selected">
+          <div class="p-cb">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="p-thumb" style="background: linear-gradient(135deg, #2563eb, #7c3aed);"><span class="p-dur">11:40</span></div>
+          <div class="p-info">
+            <div class="p-vtitle">TypeScript Utility Types &amp; Real Patterns</div>
+            <div class="p-vmeta">CodeLab Daily · 182K views</div>
+          </div>
+        </div>
+
+        <div class="p-row selected">
+          <div class="p-cb">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="p-thumb" style="background: linear-gradient(135deg, #059669, #10b981);"><span class="p-dur">22:15</span></div>
+          <div class="p-info">
+            <div class="p-vtitle">Zero-Dependency Node.js Testing Guide</div>
+            <div class="p-vmeta">Backend Forge · 68K views</div>
+          </div>
+        </div>
+
+        <div class="p-row">
+          <div class="p-cb"></div>
+          <div class="p-thumb" style="background: linear-gradient(135deg, #9333ea, #ec4899);"><span class="p-dur">1:02:30</span></div>
+          <div class="p-info">
+            <div class="p-vtitle">Late Night Coding Synthwave Focus Mix</div>
+            <div class="p-vmeta">Nightwave Radio · 430K views</div>
+          </div>
+        </div>
+
+        <div class="p-bar">
+          <span class="ytms-badge-count">3 / 48 selected</span>
+          <div class="p-bar-btns">
+            <span class="ytms-btn ytms-btn-primary">+ Playlist</span>
+            <span class="ytms-btn">Move</span>
+            <span class="ytms-btn">↑ Top</span>
+            <span class="ytms-btn">Filter</span>
+            <span class="ytms-btn ytms-btn-danger">Remove</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

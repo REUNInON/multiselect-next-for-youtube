@@ -123,13 +123,16 @@ To test:
 
 ---
 
-## 6. Required images
+## 6. Store images (Ready in `store-assets/out/`)
 
-| Asset | Size | Chrome | Firefox |
-| :--- | :--- | :--- | :--- |
-| Store icon | 128×128 PNG | Required (`icons/icon128.png`) | Taken from package |
-| Screenshots | 1280×800 (or 640×400) PNG/JPG | **At least 1**, up to 5 | Optional, recommended |
-| Small promo tile | 440×280 PNG/JPG | Requested by the dashboard | — |
-| Marquee | 1400×560 | Optional | — |
+All promotional images and screenshots are pre-rendered at exact store dimensions (regenerate anytime with `npm run assets`):
 
-Screenshot ideas: (1) playlist with several videos selected + bottom toolbar, (2) "Add to playlist" dialog, (3) Filter dialog, (4) toolbar popup with language selector.
+| Asset | File | Size | Chrome | Firefox |
+| :--- | :--- | :--- | :--- | :--- |
+| Store icon | `icons/icon128.png` | 128×128 PNG | Required | Taken from package |
+| Screenshot 1 | `store-assets/out/01-playlist-multiselect-1280x800.png` | 1280×800 PNG | Required (1–5) | Recommended |
+| Screenshot 2 | `store-assets/out/02-add-to-playlist-1280x800.png` | 1280×800 PNG | Recommended | Recommended |
+| Screenshot 3 | `store-assets/out/03-filter-and-regex-1280x800.png` | 1280×800 PNG | Recommended | Recommended |
+| Screenshot 4 | `store-assets/out/04-light-mode-and-popup-1280x800.png` | 1280×800 PNG | Recommended | Recommended |
+| Small promo tile | `store-assets/out/promo-small-440x280.png` | 440×280 PNG | Required | — |
+| Marquee tile | `store-assets/out/promo-marquee-1400x560.png` | 1400×560 PNG | Optional | — |

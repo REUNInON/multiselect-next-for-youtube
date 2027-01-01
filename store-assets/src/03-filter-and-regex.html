@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dark class="ytms-active">
+  <head>
+    <meta charset="UTF-8" />
+    <title>03 - Filter & RegEx Modal</title>
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="frame.css" />
+    <link rel="stylesheet" href="mock.css" />
+  </head>
+  <body class="canvas">
+    <div class="headline">
+      <h1>Smart filtering with <span class="accent">duration &amp; RegEx</span></h1>
+      <p>Match videos by title, channel name, or duration (mm:ss) — replace, add, intersect, or remove.</p>
+    </div>
+
+    <div class="window">
+      <div class="chrome">
+        <span class="dot r"></span>
+        <span class="dot y"></span>
+        <span class="dot g"></span>
+        <div class="url">youtube.com/playlist?list=PL8dPuuaLjXtO65LeD2p4_Sb5XQ51par_b</div>
+        <img class="ext-icon" src="../../icons/icon48.png" alt="" />
+      </div>
+
+      <div class="viewport">
+        <div class="page">
+          <div class="yt">
+            <div class="masthead">
+              <div class="hamb"><i></i><i></i><i></i></div>
+              <div class="search">
+                <div class="box">Search</div>
+                <div class="btn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="mast-right">
+                <div class="avatar"></div>
+              </div>
+            </div>
+
+            <div class="pl-layout">
+              <div class="mini-guide">
+                <div class="item">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                  <span>Home</span>
+                </div>
+              </div>
+
+              <div class="pl-header" style="background: linear-gradient(180deg, #1e3a5f 0%, #15243b 55%, #111827 100%);">
+                <div class="cover">
+                  <div class="thumb big" style="background: linear-gradient(135deg, #0284c7, #2563eb);">
+                    <span class="tw">DEV</span>
+                  </div>
+                </div>
+                <h2>Saved Tutorials</h2>
+                <div class="pl-meta">142 videos · Unlisted</div>
+              </div>
+
+              <div class="pl-list">
+                <div class="row ytms-card ytms-selected">
+                  <div class="idx">1</div>
+                  <div class="thumb" style="background: linear-gradient(135deg, #ea580c, #dc2626);"><span class="tw">JS</span><span class="dur">18:05</span></div>
+                  <div class="info"><div class="title">Modern Browser Extensions in Manifest V3 — Complete Guide</div><div class="meta">CodeLab Daily · 94K views</div></div>
+                </div>
+                <div class="row ytms-card">
+                  <div class="idx">2</div>
+                  <div class="thumb" style="background: linear-gradient(135deg, #9333ea, #ec4899);"><span class="tw">MIX</span><span class="dur">1:12:40</span></div>
+                  <div class="info"><div class="title">Ambient Piano Study Session — 1 Hour Mix</div><div class="meta">Quiet Rooms · 540K views</div></div>
+                </div>
+                <div class="row ytms-card ytms-selected">
+                  <div class="idx">3</div>
+                  <div class="thumb" style="background: linear-gradient(135deg, #059669, #10b981);"><span class="tw">API</span><span class="dur">22:15</span></div>
+                  <div class="info"><div class="title">Zero-Dependency Node.js Testing — Practical Tutorial</div><div class="meta">CodeLab Daily · 68K views</div></div>
+                </div>
+                <div class="row ytms-card">
+                  <div class="idx">4</div>
+                  <div class="thumb" style="background: linear-gradient(135deg, #d97706, #eab308);"><span class="tw">TIP</span><span class="dur">0:58</span></div>
+                  <div class="info"><div class="title">1-Minute CSS Grid Trick</div><div class="meta">CodeLab Daily · 310K views</div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Real Extension Modal: Filter & Select -->
+            <div class="ytms-modal-backdrop">
+              <div class="ytms-modal" style="max-width: 510px;">
+                <div class="ytms-modal-header">
+                  <h3>Filter &amp; Select Videos</h3>
+                  <button type="button" class="ytms-icon-btn">✕</button>
+                </div>
+                <div class="ytms-modal-body">
+                  <div class="ytms-form-grid">
+                    <label class="ytms-field">
+                      <span>Title contains</span>
+                      <input type="text" class="ytms-input" value="tutorial|guide" />
+                    </label>
+                    <label class="ytms-field">
+                      <span>Channel contains</span>
+                      <input type="text" class="ytms-input" value="CodeLab" />
+                    </label>
+                    <div class="ytms-field-row">
+                      <label class="ytms-field">
+                        <span>Min duration (min or mm:ss)</span>
+                        <input type="text" class="ytms-input" value="5:00" />
+                      </label>
+                      <label class="ytms-field">
+                        <span>Max duration (min or mm:ss)</span>
+                        <input type="text" class="ytms-input" value="30:00" />
+                      </label>
+                    </div>
+                    <label class="ytms-check-row">
+                      <input type="checkbox" checked />
+                      <span>Use Regular Expressions (RegEx)</span>
+                    </label>
+                    <label class="ytms-field">
+                      <span>Selection mode</span>
+                      <select class="ytms-select">
+                        <option selected>Replace current selection</option>
+                        <option>Add to current selection</option>
+                        <option>Filter within current selection</option>
+                        <option>Remove matches from selection</option>
+                      </select>
+                    </label>
+                  </div>
+                </div>
+                <div class="ytms-modal-footer">
+                  <button type="button" class="ytms-btn ytms-btn-primary">Apply Filter</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Popup Static Preview</title>
+    <link rel="stylesheet" href="../../popup.css" />
+    <style>
+      html,
+      body {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="header">
+        <div class="logo">
+          <img src="../../icons/icon48.png" alt="logo" />
+          <div>
+            <h1>MultiSelect Next</h1>
+            <p class="sub">Bulk Selection for YouTube</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button type="button" class="tab-btn active">Controls</button>
+        <button type="button" class="tab-btn">Guide</button>
+      </div>
+
+      <div class="tab-panel active">
+        <div class="card">
+          <div class="row">
+            <span class="label">Status</span>
+            <span class="pill on">Active (3/8)</span>
+          </div>
+          <button type="button" class="primary-btn">Disable Multiselect Mode</button>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <span class="label">Language</span>
+            <select class="select">
+              <option>System Default</option>
+              <option selected>English</option>
+              <option>Deutsch</option>
+              <option>Français</option>
+              <option>Türkçe</option>
+              <option>Italiano</option>
+              <option>Español</option>
+            </select>
+          </div>
+          <label class="switch-row">
+            <span>Show floating Multiselect button</span>
+            <input type="checkbox" checked />
+          </label>
+          <label class="switch-row">
+            <span>Confirm before removing videos</span>
+            <input type="checkbox" checked />
+          </label>
+        </div>
+
+        <div class="card shortcuts">
+          <div class="sec-title">Shortcuts</div>
+          <div class="shortcut-row"><span>Toggle Mode</span><kbd>Alt + M</kbd></div>
+          <div class="shortcut-row"><span>Range Select</span><kbd>Shift + Click</kbd></div>
+          <div class="shortcut-row"><span>Select All</span><kbd>Ctrl + A</kbd></div>
+          <div class="shortcut-row"><span>Clear / Exit</span><kbd>Esc</kbd></div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <a class="kofi-btn" href="#">☕ Support on Ko-fi</a>
+      </div>
+    </div>
+  </body>
+</html>

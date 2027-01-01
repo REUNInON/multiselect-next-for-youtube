@@ -152,6 +152,7 @@ html.ytms-active .ytms-checkbox,
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  width: max-content;
   max-width: calc(100vw - 32px);
   padding: 10px 14px;
   border-radius: 16px;

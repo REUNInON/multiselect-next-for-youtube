@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en" class="ytms-active">
+  <head>
+    <meta charset="UTF-8" />
+    <title>04 - Light Mode, Home Feed & Popup</title>
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="frame.css" />
+    <link rel="stylesheet" href="mock.css" />
+    <style>
+      /* Fit full popup cleanly including floating-button toggle and Ko-fi footer */
+      .popup-frame {
+        top: 40px;
+        right: 12px;
+        width: 332px;
+        height: 556px;
+      }
+      .popup-frame iframe {
+        width: 332px;
+        height: 556px;
+        transform: none;
+      }
+    </style>
+  </head>
+  <body class="canvas">
+    <div class="headline">
+      <h1>Works everywhere — <span class="accent">Light, Dark &amp; 6 languages</span></h1>
+      <p>Select videos from Home, Subscriptions, Search &amp; Channels. Hide the floating button anytime.</p>
+    </div>
+
+    <div class="window light">
+      <div class="chrome">
+        <span class="dot r"></span>
+        <span class="dot y"></span>
+        <span class="dot g"></span>
+        <div class="url">youtube.com</div>
+        <img class="ext-icon highlight" src="../../icons/icon48.png" alt="" />
+      </div>
+
+      <div class="viewport">
+        <div class="page">
+          <div class="yt light">
+            <div class="masthead">
+              <div class="hamb"><i></i><i></i><i></i></div>
+              <div class="search">
+                <div class="box">Search</div>
+                <div class="btn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="mast-right">
+                <div class="avatar"></div>
+              </div>
+            </div>
+
+            <div class="home-layout">
+              <div class="mini-guide">
+                <div class="item">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                  <span>Home</span>
+                </div>
+                <div class="item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>
+                  <span>Subs</span>
+                </div>
+                <div class="item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                  <span>You</span>
+                </div>
+              </div>
+
+              <div class="feed">
+                <div class="chips">
+                  <div class="chip active">All</div>
+                  <div class="chip">Programming</div>
+                  <div class="chip">Music</div>
+                  <div class="chip">Design</div>
+                  <div class="chip">Podcasts</div>
+                  <div class="chip">Recently uploaded</div>
+                </div>
+
+                <div class="grid">
+                  <!-- Card 1 (selected) -->
+                  <div class="gcard ytms-card ytms-selected">
+                    <button type="button" class="ytms-checkbox ytms-checked"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #2563eb, #06b6d4);"><span class="tw">CSS</span><span class="dur">12:18</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #2563eb;"></div>
+                      <div>
+                        <div class="gtitle">Modern CSS Layouts Without Frameworks</div>
+                        <div class="gch">Layout Lab</div>
+                        <div class="gmt">148K views · 2 days ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 2 (unselected) -->
+                  <div class="gcard ytms-card">
+                    <button type="button" class="ytms-checkbox"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #ea580c, #f59e0b);"><span class="tw">AUDIO</span><span class="dur">9:44</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #ea580c;"></div>
+                      <div>
+                        <div class="gtitle">Minimal Desk Setup for Deep Focus</div>
+                        <div class="gch">Studio Craft</div>
+                        <div class="gmt">320K views · 1 week ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 3 (selected) -->
+                  <div class="gcard ytms-card ytms-selected">
+                    <button type="button" class="ytms-checkbox ytms-checked"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #7c3aed, #ec4899);"><span class="tw">GIT</span><span class="dur">15:30</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #7c3aed;"></div>
+                      <div>
+                        <div class="gtitle">Clean Open-Source Releases on GitHub</div>
+                        <div class="gch">CodeLab Daily</div>
+                        <div class="gmt">76K views · 4 days ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 4 (under popup) -->
+                  <div class="gcard ytms-card">
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #059669, #14b8a6);"><span class="tw">RUST</span><span class="dur">21:10</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #059669;"></div>
+                      <div>
+                        <div class="gtitle">Building Fast CLI Tools From Scratch</div>
+                        <div class="gch">Systems Note</div>
+                        <div class="gmt">89K views · 2 weeks ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 5 (unselected) -->
+                  <div class="gcard ytms-card">
+                    <button type="button" class="ytms-checkbox"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #dc2626, #f43f5e);"><span class="tw">DOC</span><span class="dur">26:05</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #dc2626;"></div>
+                      <div>
+                        <div class="gtitle">History of Web Browsers in 25 Minutes</div>
+                        <div class="gch">Tech Archive</div>
+                        <div class="gmt">512K views · 3 weeks ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 6 (selected) -->
+                  <div class="gcard ytms-card ytms-selected">
+                    <button type="button" class="ytms-checkbox ytms-checked"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #4f46e5, #0ea5e9);"><span class="tw">PERF</span><span class="dur">13:45</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #4f46e5;"></div>
+                      <div>
+                        <div class="gtitle">Making Vanilla JS Feel Instant</div>
+                        <div class="gch">Frontend Bits</div>
+                        <div class="gmt">114K views · 6 days ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 7 -->
+                  <div class="gcard ytms-card">
+                    <button type="button" class="ytms-checkbox"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #0d9488, #22c55e);"><span class="tw">LIVE</span><span class="dur">48:12</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #0d9488;"></div>
+                      <div>
+                        <div class="gtitle">Acoustic Lo-Fi Beats for Reading</div>
+                        <div class="gch">Soundroom</div>
+                        <div class="gmt">280K views · 1 month ago</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card 8 -->
+                  <div class="gcard ytms-card">
+                    <div class="thumb grid" style="background: linear-gradient(135deg, #b45309, #d97706);"><span class="tw">UX</span><span class="dur">10:02</span></div>
+                    <div class="gmeta">
+                      <div class="gav" style="background: #b45309;"></div>
+                      <div>
+                        <div class="gtitle">Keyboard-First UX Patterns</div>
+                        <div class="gch">Pixel Craft</div>
+                        <div class="gmt">64K views · 9 days ago</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Light-mode non-playlist bottom bar -->
+            <div id="ytms-bar" class="ytms-bar-open" style="left: 36%;">
+              <div class="ytms-bar-left">
+                <span class="ytms-badge-count">3 / 8 selected</span>
+                <button type="button" class="ytms-btn">All</button>
+                <button type="button" class="ytms-btn">Clear</button>
+                <button type="button" class="ytms-btn">Invert</button>
+                <button type="button" class="ytms-btn">Filter</button>
+              </div>
+              <div class="ytms-bar-right">
+                <button type="button" class="ytms-btn ytms-btn-primary">+ Playlist</button>
+                <button type="button" class="ytms-btn">Copy</button>
+                <button type="button" class="ytms-btn">Export/Import</button>
+                <button type="button" class="ytms-icon-btn">?</button>
+                <button type="button" class="ytms-icon-btn">✕</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real Extension Popup floating from toolbar icon -->
+      <div class="popup-frame">
+        <iframe src="popup-preview.html" title="Extension Popup"></iframe>
+      </div>
+    </div>
+  </body>
+</html>
